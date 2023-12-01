@@ -1,4 +1,4 @@
-![](https://i.imgur.com/vTiNuOi.png)
+![](https://i.imgur.com/2Ggx2bZ.png)
 
 # Invest+: Uma Experiência de Investimento Inovadora
 
@@ -28,4 +28,4 @@ A personalização é priorizada por meio da tela de configuração do app e per
 ### Observação Importante: Apenas CRUD, sem Back-end Complexo
 É essencial ressaltar que o Invest+ adota uma abordagem eficiente, baseada em operações CRUD (Create, Read, Update, Delete), sem a necessidade de um back-end complexo. Essa simplicidade na estrutura permite uma maior agilidade no desenvolvimento, manutenção e escalabilidade.
 
-![](https://i.imgur.com/uEzRp3D.png)
+![](https://i.imgur.com/IP1dbOu.png)
